@@ -172,11 +172,11 @@ Aegis is currently under active development and construction. Features, architec
 
 ## Author
 
-**Jatin Rajani**
+**Arpit Sharma**
 
-Computer Science Engineer | AI & Full Stack Developer
+Computer Science Engineer
 
-GitHub: https://github.com/mejatinrajani
+GitHub: https://github.com/Arpit28105/Aegis-MHPCD.git
 
 ---
 
